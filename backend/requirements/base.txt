@@ -1,0 +1,9 @@
+Django>=5.1,<6
+djangorestframework>=3.15,<4
+djangorestframework-simplejwt>=5.3,<6
+django-cors-headers>=4.6,<5
+psycopg[binary]>=3.2,<4
+redis>=5.0,<6
+gunicorn>=23.0,<24
+google-auth>=2.29,<3
+requests>=2.32,<3

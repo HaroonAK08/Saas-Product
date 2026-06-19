@@ -1,0 +1,21 @@
+{
+  "name": "devsprint",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "mobile"
+  ],
+  "scripts": {
+    "dev": "docker compose up --build",
+    "dev:backend": "bash backend/scripts/dev-local.sh",
+    "dev:backend:docker": "docker compose up --build backend db redis",
+    "dev:frontend": "npm run dev -w frontend",
+    "dev:mobile": "npm run start -w mobile",
+    "docker:up": "docker compose up --build",
+    "docker:down": "docker compose down",
+    "docker:logs": "docker compose logs -f",
+    "build": "npm run build -w frontend",
+    "lint": "npm run lint -w frontend"
+  }
+}
